@@ -1,0 +1,6 @@
+{
+  "name": "King Balloons",
+  "description": "Distribuidora de balões e decoração com balões em Contagem, MG. Produtos de qualidade, atendimento atencioso e composições criativas para suas comemorações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
